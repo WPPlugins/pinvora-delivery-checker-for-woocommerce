@@ -1,0 +1,291 @@
+/**
+ * Pinvora Customer-Facing Delivery Checker Styles
+ * Compact, Space-Efficient E-Commerce Design
+ */
+
+.pinvora-widget {
+	margin: 12px 0 14px 0;
+	padding: 12px 14px;
+	border: 1px solid #e2e8f0;
+	border-radius: 8px;
+	background-color: #ffffff;
+	box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+	font-family: inherit;
+	box-sizing: border-box;
+	clear: both;
+	max-width: 520px;
+	width: 100%;
+}
+
+.pinvora-widget * {
+	box-sizing: border-box;
+}
+
+/* ==========================================================================
+   Widget Header (Compact Inline Title with Icon)
+   ========================================================================== */
+
+.pinvora-widget-header {
+	display: flex;
+	align-items: center;
+	gap: 7px;
+	margin-bottom: 8px;
+	line-height: 1.2;
+}
+
+.pinvora-icon-truck {
+	color: #2563eb;
+	flex-shrink: 0;
+}
+
+.pinvora-widget-title {
+	font-size: 13px;
+	font-weight: 600;
+	color: #0f172a;
+	margin: 0;
+	line-height: 1.2;
+	letter-spacing: -0.1px;
+}
+
+/* ==========================================================================
+   Input Form & Action Button
+   ========================================================================== */
+
+.pinvora-form {
+	margin: 0;
+}
+
+.pinvora-input-wrapper {
+	position: relative;
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	width: 100%;
+}
+
+.pinvora-input-icon {
+	position: absolute;
+	left: 10px;
+	top: 50%;
+	transform: translateY(-50%);
+	color: #94a3b8;
+	pointer-events: none;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	z-index: 1;
+}
+
+.pinvora-input {
+	flex: 1;
+	min-width: 0;
+	height: 36px !important;
+	padding: 0 10px 0 30px !important;
+	border: 1px solid #cbd5e1 !important;
+	border-radius: 6px !important;
+	font-size: 13px !important;
+	font-weight: 500 !important;
+	font-family: inherit !important;
+	background-color: #ffffff !important;
+	color: #0f172a !important;
+	outline: none !important;
+	box-shadow: none !important;
+	transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.pinvora-input:focus {
+	border-color: #2563eb !important;
+	box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.12) !important;
+}
+
+.pinvora-input::placeholder {
+	color: #94a3b8;
+	font-weight: 400;
+}
+
+.pinvora-button {
+	height: 36px !important;
+	padding: 0 14px !important;
+	background-color: #0f172a !important;
+	color: #ffffff !important;
+	border: none !important;
+	border-radius: 6px !important;
+	font-size: 13px !important;
+	font-weight: 600 !important;
+	font-family: inherit !important;
+	cursor: pointer;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 6px;
+	white-space: nowrap;
+	box-shadow: none !important;
+	transition: background-color 0.15s ease;
+}
+
+.pinvora-button:hover {
+	background-color: #1e293b !important;
+}
+
+.pinvora-button:active {
+	background-color: #0f172a !important;
+}
+
+.pinvora-button:disabled {
+	opacity: 0.6;
+	cursor: not-allowed;
+}
+
+/* Spinner */
+.pinvora-spinner {
+	display: none;
+	width: 13px;
+	height: 13px;
+	border: 2px solid rgba(255, 255, 255, 0.35);
+	border-radius: 50%;
+	border-top-color: #ffffff;
+	animation: pinvora-spin 0.6s linear infinite;
+	flex-shrink: 0;
+}
+
+.pinvora-button.pinvora-loading .pinvora-spinner {
+	display: inline-block;
+}
+
+@keyframes pinvora-spin {
+	to {
+		transform: rotate(360deg);
+	}
+}
+
+/* ==========================================================================
+   Results Container & Notification Feedback (Compact)
+   ========================================================================== */
+
+.pinvora-result-container {
+	margin-top: 10px;
+	border-radius: 6px;
+	overflow: hidden;
+}
+
+/* Success Result Card */
+.pinvora-result-success {
+	padding: 10px 12px;
+	background-color: #f8fafc;
+	border: 1px solid #e2e8f0;
+	border-left: 3px solid #16a34a;
+	border-radius: 6px;
+}
+
+/* Error Result Card */
+.pinvora-result-error {
+	padding: 10px 12px;
+	background-color: #fef2f2;
+	border: 1px solid #fecaca;
+	border-left: 3px solid #dc2626;
+	border-radius: 6px;
+}
+
+.pinvora-result-header {
+	display: flex;
+	align-items: flex-start;
+	gap: 7px;
+}
+
+.pinvora-result-icon {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	flex-shrink: 0;
+	margin-top: 1px;
+}
+
+.pinvora-icon-success {
+	color: #16a34a;
+}
+
+.pinvora-icon-error {
+	color: #dc2626;
+}
+
+.pinvora-result-message {
+	font-size: 12.5px;
+	font-weight: 600;
+	line-height: 1.4;
+	color: #0f172a;
+	margin: 0;
+}
+
+/* ==========================================================================
+   Badges Breakdown Row (Compact)
+   ========================================================================== */
+
+.pinvora-result-badges {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px;
+	margin-top: 8px;
+	padding-top: 8px;
+	border-top: 1px solid #f1f5f9;
+}
+
+.pinvora-badge {
+	display: inline-flex;
+	align-items: center;
+	gap: 4px;
+	padding: 2px 7px;
+	border-radius: 4px;
+	font-size: 11px;
+	font-weight: 500;
+	line-height: 1.25;
+}
+
+.pinvora-badge svg {
+	flex-shrink: 0;
+}
+
+.pinvora-badge-cod-yes {
+	background-color: #ecfdf5;
+	color: #065f46;
+	border: 1px solid #a7f3d0;
+}
+
+.pinvora-badge-cod-no {
+	background-color: #f8fafc;
+	color: #475569;
+	border: 1px solid #cbd5e1;
+}
+
+.pinvora-badge-duration {
+	background-color: #eff6ff;
+	color: #1e40af;
+	border: 1px solid #bfdbfe;
+}
+
+.pinvora-badge-processing {
+	background-color: #fffbeb;
+	color: #92400e;
+	border: 1px solid #fde68a;
+}
+
+.pinvora-badge-location {
+	background-color: #f1f5f9;
+	color: #334155;
+	border: 1px solid #e2e8f0;
+}
+
+/* ==========================================================================
+   Responsive Breakpoints
+   ========================================================================== */
+
+@media (max-width: 480px) {
+	.pinvora-widget {
+		max-width: 100%;
+		margin: 10px 0 12px 0;
+		padding: 10px 12px;
+	}
+
+	.pinvora-input-wrapper {
+		flex-direction: row;
+	}
+}

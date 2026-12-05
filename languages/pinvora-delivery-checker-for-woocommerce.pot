@@ -1,0 +1,1543 @@
+# Copyright (C) 2026 MysticPlug
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Pinvora – Delivery Checker for WooCommerce 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/pinvora-delivery-checker-for-woocommerce\n"
+"Last-Translator: Pinvora <support@pinvora.com>\n"
+"Language-Team: Pinvora <support@pinvora.com>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-01T09:44:57+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: pinvora-delivery-checker-for-woocommerce\n"
+
+#. Plugin Name of the plugin
+#: pinvora-delivery-checker-for-woocommerce.php
+msgid "Pinvora – Delivery Checker for WooCommerce"
+msgstr ""
+
+#. Description of the plugin
+#: pinvora-delivery-checker-for-woocommerce.php
+msgid "Validate delivery availability using PIN codes, display estimated delivery information, and show Cash on Delivery (COD) availability for WooCommerce stores."
+msgstr ""
+
+#. Author of the plugin
+#: pinvora-delivery-checker-for-woocommerce.php
+msgid "MysticPlug"
+msgstr ""
+
+#: App/Controllers/Admin/AdminController.php:44
+#: App/Controllers/Admin/AdminController.php:45
+#: App/Helpers/Label.php:51
+msgid "Pinvora"
+msgstr ""
+
+#: App/Controllers/Admin/PinCodeAdminController.php:29
+#: App/Controllers/Admin/PinCodeAdminController.php:54
+#: App/Controllers/Admin/PinCodeAdminController.php:88
+#: App/Controllers/Admin/PinCodeAdminController.php:123
+#: App/Controllers/Admin/PinCodeAdminController.php:146
+#: App/Controllers/Admin/PinCodeAdminController.php:174
+#: App/Controllers/Admin/SettingsAdminController.php:29
+#: App/Controllers/Admin/SettingsAdminController.php:46
+msgid "Permission denied."
+msgstr ""
+
+#: App/Controllers/Admin/PinCodeAdminController.php:59
+#: App/Controllers/Admin/PinCodeAdminController.php:128
+msgid "Invalid PIN code ID specified."
+msgstr ""
+
+#: App/Controllers/Admin/PinCodeAdminController.php:64
+msgid "PIN code not found."
+msgstr ""
+
+#: App/Controllers/Admin/PinCodeAdminController.php:153
+#: App/Controllers/Admin/PinCodeAdminController.php:181
+msgid "Invalid ID specified."
+msgstr ""
+
+#: App/Controllers/Admin/PinCodeAdminController.php:159
+msgid "Status updated successfully."
+msgstr ""
+
+#: App/Controllers/Admin/PinCodeAdminController.php:163
+msgid "Failed to update status."
+msgstr ""
+
+#: App/Controllers/Admin/PinCodeAdminController.php:187
+msgid "COD availability updated successfully."
+msgstr ""
+
+#: App/Controllers/Admin/PinCodeAdminController.php:191
+msgid "Failed to update COD status."
+msgstr ""
+
+#: App/Controllers/Admin/SettingsAdminController.php:68
+msgid "Invalid settings payload."
+msgstr ""
+
+#: App/Controllers/Admin/SettingsAdminController.php:88
+msgid "Settings saved successfully."
+msgstr ""
+
+#: App/Controllers/Ajax/AjaxDispatcher.php:40
+msgid "Insufficient permissions."
+msgstr ""
+
+#: App/Controllers/Ajax/AjaxDispatcher.php:47
+msgid "Security verification failed. Please refresh the page."
+msgstr ""
+
+#: App/Controllers/Ajax/AjaxDispatcher.php:56
+msgid "Invalid or unknown admin method requested."
+msgstr ""
+
+#: App/Controllers/Ajax/AjaxDispatcher.php:63
+msgid "An unexpected server error occurred."
+msgstr ""
+
+#: App/Controllers/Ajax/AjaxDispatcher.php:78
+msgid "Security check failed. Please reload the page."
+msgstr ""
+
+#: App/Controllers/Ajax/AjaxDispatcher.php:87
+#: App/Models/DeliveryCalculator.php:42
+#: App/Models/DeliveryCalculator.php:53
+msgid "Please enter a valid PIN code."
+msgstr ""
+
+#: App/Controllers/Ajax/AjaxDispatcher.php:101
+msgid "Unable to check delivery at this moment."
+msgstr ""
+
+#: App/Controllers/Store/CheckerController.php:108
+msgid "Checking delivery..."
+msgstr ""
+
+#: App/Controllers/Store/CheckerController.php:109
+msgid "Please enter a PIN code."
+msgstr ""
+
+#: App/Controllers/Store/CheckerController.php:110
+msgid "Unable to check delivery. Please try again."
+msgstr ""
+
+#: App/Controllers/Store/CheckerController.php:218
+msgid "Delivery & COD Availability"
+msgstr ""
+
+#: App/Controllers/Store/CheckerController.php:221
+msgid "Check"
+msgstr ""
+
+#: App/Controllers/Store/CheckerController.php:224
+msgid "Enter PIN code"
+msgstr ""
+
+#: App/Helpers/Label.php:20
+msgid "Save"
+msgstr ""
+
+#: App/Helpers/Label.php:21
+msgid "Saving..."
+msgstr ""
+
+#: App/Helpers/Label.php:22
+msgid "Cancel"
+msgstr ""
+
+#: App/Helpers/Label.php:23
+msgid "Delete"
+msgstr ""
+
+#: App/Helpers/Label.php:24
+msgid "Edit"
+msgstr ""
+
+#: App/Helpers/Label.php:25
+msgid "Add"
+msgstr ""
+
+#: App/Helpers/Label.php:26
+msgid "Close"
+msgstr ""
+
+#: App/Helpers/Label.php:27
+msgid "Search"
+msgstr ""
+
+#: App/Helpers/Label.php:28
+msgid "Clear"
+msgstr ""
+
+#: App/Helpers/Label.php:29
+msgid "Clear Filters"
+msgstr ""
+
+#: App/Helpers/Label.php:30
+msgid "Active"
+msgstr ""
+
+#: App/Helpers/Label.php:31
+msgid "Inactive"
+msgstr ""
+
+#: App/Helpers/Label.php:32
+msgid "Enabled"
+msgstr ""
+
+#: App/Helpers/Label.php:33
+msgid "Disabled"
+msgstr ""
+
+#: App/Helpers/Label.php:34
+#: App/Helpers/Label.php:209
+#: App/Models/DeliveryCalculator.php:228
+msgid "Available"
+msgstr ""
+
+#: App/Helpers/Label.php:35
+msgid "Unavailable"
+msgstr ""
+
+#: App/Helpers/Label.php:36
+msgid "Previous"
+msgstr ""
+
+#: App/Helpers/Label.php:37
+msgid "Next"
+msgstr ""
+
+#: App/Helpers/Label.php:38
+msgid "Loading..."
+msgstr ""
+
+#: App/Helpers/Label.php:39
+#: App/Helpers/Label.php:85
+msgid "Actions"
+msgstr ""
+
+#: App/Helpers/Label.php:40
+#: App/Helpers/Label.php:84
+msgid "Status"
+msgstr ""
+
+#: App/Helpers/Label.php:41
+msgid "Copy"
+msgstr ""
+
+#: App/Helpers/Label.php:42
+msgid "Copied"
+msgstr ""
+
+#: App/Helpers/Label.php:43
+#: App/Helpers/Label.php:87
+#: App/Helpers/Label.php:88
+msgid "days"
+msgstr ""
+
+#: App/Helpers/Label.php:44
+msgid "day"
+msgstr ""
+
+#: App/Helpers/Label.php:45
+msgid "working days"
+msgstr ""
+
+#: App/Helpers/Label.php:46
+msgid "working day"
+msgstr ""
+
+#: App/Helpers/Label.php:47
+msgid "Select an option..."
+msgstr ""
+
+#: App/Helpers/Label.php:52
+msgid "Know Before You Order"
+msgstr ""
+
+#: App/Helpers/Label.php:53
+msgid "PIN Codes"
+msgstr ""
+
+#: App/Helpers/Label.php:54
+#: App/Helpers/Label.php:216
+msgid "Delivery Settings"
+msgstr ""
+
+#: App/Helpers/Label.php:55
+msgid "Pinvora Documentation & Help"
+msgstr ""
+
+#: App/Helpers/Label.php:56
+msgid "Pro"
+msgstr ""
+
+#: App/Helpers/Label.php:56
+msgid "Free"
+msgstr ""
+
+#: App/Helpers/Label.php:60
+msgid "PIN Code Management"
+msgstr ""
+
+#: App/Helpers/Label.php:61
+msgid "Manage delivery availability, transit duration, and COD settings for your serviceable PIN codes."
+msgstr ""
+
+#: App/Helpers/Label.php:62
+msgid "Add PIN Code"
+msgstr ""
+
+#: App/Helpers/Label.php:63
+msgid "Total PIN Codes"
+msgstr ""
+
+#: App/Helpers/Label.php:64
+msgid "Configured in store database"
+msgstr ""
+
+#: App/Helpers/Label.php:65
+msgid "Active PIN Codes"
+msgstr ""
+
+#: App/Helpers/Label.php:66
+msgid "Enabled for customer checking"
+msgstr ""
+
+#: App/Helpers/Label.php:67
+msgid "Inactive PIN Codes"
+msgstr ""
+
+#: App/Helpers/Label.php:68
+msgid "Suspended locations"
+msgstr ""
+
+#: App/Helpers/Label.php:69
+#: App/Helpers/Label.php:91
+#: App/Helpers/Label.php:180
+msgid "COD Available"
+msgstr ""
+
+#: App/Helpers/Label.php:70
+msgid "Eligible for Cash on Delivery"
+msgstr ""
+
+#: App/Helpers/Label.php:71
+msgid "Search by PIN code, city, or state..."
+msgstr ""
+
+#: App/Helpers/Label.php:72
+msgid "All Status"
+msgstr ""
+
+#: App/Helpers/Label.php:73
+msgid "Active Only"
+msgstr ""
+
+#: App/Helpers/Label.php:74
+msgid "Inactive Only"
+msgstr ""
+
+#: App/Helpers/Label.php:75
+msgid "All Payment Modes"
+msgstr ""
+
+#: App/Helpers/Label.php:76
+msgid "COD Available Only"
+msgstr ""
+
+#: App/Helpers/Label.php:77
+#: App/Helpers/Label.php:181
+#: App/Helpers/Label.php:212
+msgid "Prepaid Only"
+msgstr ""
+
+#: App/Helpers/Label.php:78
+msgid "PIN Code"
+msgstr ""
+
+#: App/Helpers/Label.php:79
+msgid "Location"
+msgstr ""
+
+#: App/Helpers/Label.php:80
+msgid "Delivery Duration"
+msgstr ""
+
+#: App/Helpers/Label.php:81
+msgid "Transit Window (Min–Max)"
+msgstr ""
+
+#: App/Helpers/Label.php:82
+msgid "Processing Time"
+msgstr ""
+
+#: App/Helpers/Label.php:83
+msgid "COD"
+msgstr ""
+
+#: App/Helpers/Label.php:86
+msgid "Default"
+msgstr ""
+
+#: App/Helpers/Label.php:89
+msgid "Same-day"
+msgstr ""
+
+#: App/Helpers/Label.php:90
+msgid "Ships in"
+msgstr ""
+
+#: App/Helpers/Label.php:92
+#: App/Helpers/Label.php:384
+msgid "COD Disabled"
+msgstr ""
+
+#: App/Helpers/Label.php:93
+msgid "Click to toggle Cash on Delivery availability"
+msgstr ""
+
+#. translators: %s: status name (Active or Inactive)
+#: App/Helpers/Label.php:95
+#, php-format
+msgid "Click to mark as %s"
+msgstr ""
+
+#. translators: 1: number of shown locations, 2: total locations
+#: App/Helpers/Label.php:97
+#, php-format
+msgid "Showing %1$d of %2$d locations"
+msgstr ""
+
+#: App/Helpers/Label.php:98
+msgid "Loading PIN codes..."
+msgstr ""
+
+#: App/Helpers/Label.php:99
+msgid "No PIN codes found"
+msgstr ""
+
+#: App/Helpers/Label.php:100
+msgid "No locations match your filter. Click \"Add PIN Code\" above to register new serviceable destinations."
+msgstr ""
+
+#: App/Helpers/Label.php:101
+#: App/Helpers/Label.php:132
+msgid "Edit PIN Code"
+msgstr ""
+
+#: App/Helpers/Label.php:102
+#: App/Helpers/Label.php:126
+msgid "Delete PIN Code"
+msgstr ""
+
+#: App/Helpers/Label.php:103
+msgid "No PIN codes found matching your search."
+msgstr ""
+
+#: App/Helpers/Label.php:104
+msgid "No PIN codes added yet."
+msgstr ""
+
+#: App/Helpers/Label.php:105
+msgid "Add Your First PIN Code"
+msgstr ""
+
+#. translators: 1: shown items count, 2: total items count, 3: current page number, 4: total pages
+#: App/Helpers/Label.php:107
+#, php-format
+msgid "Showing %1$d of %2$d records (Page %3$d of %4$d)"
+msgstr ""
+
+#. translators: %d: number of items
+#: App/Helpers/Label.php:109
+#, php-format
+msgid "%d items"
+msgstr ""
+
+#: App/Helpers/Label.php:110
+msgid "1 item"
+msgstr ""
+
+#: App/Helpers/Label.php:111
+msgid "Per page"
+msgstr ""
+
+#: App/Helpers/Label.php:112
+msgid "First page"
+msgstr ""
+
+#: App/Helpers/Label.php:113
+msgid "Previous page"
+msgstr ""
+
+#: App/Helpers/Label.php:114
+msgid "Next page"
+msgstr ""
+
+#: App/Helpers/Label.php:115
+msgid "Last page"
+msgstr ""
+
+#. translators: 1: current page number, 2: total number of pages
+#: App/Helpers/Label.php:117
+#, php-format
+msgid "Page %1$d of %2$d"
+msgstr ""
+
+#. translators: %d: total number of pages
+#: App/Helpers/Label.php:119
+#, php-format
+msgid "of %d"
+msgstr ""
+
+#: App/Helpers/Label.php:120
+msgid "Page number"
+msgstr ""
+
+#: App/Helpers/Label.php:121
+msgid "Page"
+msgstr ""
+
+#: App/Helpers/Label.php:122
+msgid "Delete PIN Code Record"
+msgstr ""
+
+#: App/Helpers/Label.php:123
+msgid "Are you sure you want to permanently delete this PIN code? Pinvora will no longer identify this location as custom serviceable."
+msgstr ""
+
+#. translators: %s: PIN code
+#: App/Helpers/Label.php:125
+#, php-format
+msgid "Are you sure you want to permanently delete PIN code \"%s\"? Pinvora will no longer identify this location as custom serviceable."
+msgstr ""
+
+#: App/Helpers/Label.php:130
+msgid "Back to PIN Codes"
+msgstr ""
+
+#: App/Helpers/Label.php:131
+msgid "Add New PIN Code"
+msgstr ""
+
+#. translators: %s: PIN code number
+#: App/Helpers/Label.php:134
+#, php-format
+msgid "Edit PIN Code: %s"
+msgstr ""
+
+#: App/Helpers/Label.php:135
+msgid "Configure delivery serviceability, courier transit times, and Cash on Delivery eligibility for this postal area."
+msgstr ""
+
+#: App/Helpers/Label.php:136
+msgid "Update shipping transit duration, warehouse processing lead time, or payment options for this serviceable PIN code."
+msgstr ""
+
+#: App/Helpers/Label.php:137
+msgid "Save & Close"
+msgstr ""
+
+#: App/Helpers/Label.php:138
+msgid "Save changes and return to PIN codes list"
+msgstr ""
+
+#: App/Helpers/Label.php:139
+msgid "Save & Stay"
+msgstr ""
+
+#: App/Helpers/Label.php:140
+msgid "Save changes and stay on this page"
+msgstr ""
+
+#: App/Helpers/Label.php:141
+msgid "Return to PIN Code Listing"
+msgstr ""
+
+#: App/Helpers/Label.php:142
+msgid "Loading PIN code details..."
+msgstr ""
+
+#: App/Helpers/Label.php:143
+msgid "Save PIN Code"
+msgstr ""
+
+#: App/Helpers/Label.php:144
+msgid "Save Changes"
+msgstr ""
+
+#: App/Helpers/Label.php:145
+msgid "You have unsaved changes. Are you sure you want to discard them and return to PIN codes?"
+msgstr ""
+
+#: App/Helpers/Label.php:146
+msgid "Unsaved Changes"
+msgstr ""
+
+#: App/Helpers/Label.php:147
+msgid "You have unsaved changes. Are you sure you want to leave this page? Your changes will be lost."
+msgstr ""
+
+#: App/Helpers/Label.php:148
+msgid "Leave Without Saving"
+msgstr ""
+
+#: App/Helpers/Label.php:149
+msgid "Continue Editing"
+msgstr ""
+
+#: App/Helpers/Label.php:150
+msgid "Basic Location Information"
+msgstr ""
+
+#: App/Helpers/Label.php:151
+msgid "Specify the postal code, regional destination, and operational serviceability status."
+msgstr ""
+
+#: App/Helpers/Label.php:152
+msgid "PIN / Postal Code"
+msgstr ""
+
+#: App/Helpers/Label.php:153
+msgid "e.g. 638001"
+msgstr ""
+
+#: App/Helpers/Label.php:154
+msgid "Indian standard 6-digit postal code (e.g. 600001, 110001, 560001)."
+msgstr ""
+
+#: App/Helpers/Label.php:155
+msgid "City / Town"
+msgstr ""
+
+#: App/Helpers/Label.php:156
+msgid "e.g. Erode"
+msgstr ""
+
+#: App/Helpers/Label.php:157
+msgid "Displayed in customer storefront messages."
+msgstr ""
+
+#: App/Helpers/Label.php:158
+msgid "State / Region"
+msgstr ""
+
+#: App/Helpers/Label.php:159
+msgid "e.g. Tamil Nadu"
+msgstr ""
+
+#: App/Helpers/Label.php:160
+msgid "Regional state or administrative division."
+msgstr ""
+
+#: App/Helpers/Label.php:161
+msgid "Serviceability Status"
+msgstr ""
+
+#: App/Helpers/Label.php:162
+msgid "Active: Deliveries are accepted and estimated arrival dates are calculated."
+msgstr ""
+
+#: App/Helpers/Label.php:163
+msgid "Inactive / Suspended: Customers entering this PIN code will be informed delivery is unavailable."
+msgstr ""
+
+#: App/Helpers/Label.php:164
+msgid "Delivery & Shipping Durations"
+msgstr ""
+
+#: App/Helpers/Label.php:165
+msgid "Configure courier transit times and warehouse packing lead time for this specific postal area."
+msgstr ""
+
+#: App/Helpers/Label.php:166
+msgid "Minimum Delivery Days"
+msgstr ""
+
+#: App/Helpers/Label.php:167
+msgid "0 = Use store global default"
+msgstr ""
+
+#: App/Helpers/Label.php:168
+msgid "Earliest expected courier shipping arrival time in days (e.g. 2). Set 0 to inherit store settings."
+msgstr ""
+
+#: App/Helpers/Label.php:169
+msgid "Maximum Delivery Days (Optional)"
+msgstr ""
+
+#: App/Helpers/Label.php:170
+#: App/Helpers/Label.php:238
+msgid "0 = Exact single-day promise"
+msgstr ""
+
+#: App/Helpers/Label.php:171
+msgid "Latest arrival days (e.g. 4) for a date range. Leave 0 if promising a single arrival day."
+msgstr ""
+
+#: App/Helpers/Label.php:172
+msgid "Warehouse Processing Time (Working Days)"
+msgstr ""
+
+#: App/Helpers/Label.php:173
+msgid "0 = Use global processing default"
+msgstr ""
+
+#: App/Helpers/Label.php:174
+msgid "Working days required by warehouse staff to pack and hand over parcels to the courier. Calculated independently from transit time."
+msgstr ""
+
+#: App/Helpers/Label.php:175
+msgid "Payment & Cash on Delivery (COD)"
+msgstr ""
+
+#: App/Helpers/Label.php:176
+msgid "Specify whether Cash on Delivery payment is accepted for orders shipping to this location."
+msgstr ""
+
+#: App/Helpers/Label.php:177
+#: App/Helpers/Label.php:310
+msgid "Cash on Delivery (COD) Eligibility"
+msgstr ""
+
+#: App/Helpers/Label.php:178
+msgid "COD Available: Customers can choose Cash on Delivery at checkout for this PIN code."
+msgstr ""
+
+#: App/Helpers/Label.php:179
+msgid "COD Unavailable: Only online/prepaid payment methods will be accepted for this PIN code."
+msgstr ""
+
+#: App/Helpers/Label.php:182
+msgid "Live Customer Promise"
+msgstr ""
+
+#: App/Helpers/Label.php:183
+msgid "Simulated storefront customer feedback based on current values:"
+msgstr ""
+
+#: App/Helpers/Label.php:184
+msgid "Expected Transit:"
+msgstr ""
+
+#: App/Helpers/Label.php:185
+msgid "Warehouse Lead Time:"
+msgstr ""
+
+#: App/Helpers/Label.php:186
+msgid "Payment Mode:"
+msgstr ""
+
+#: App/Helpers/Label.php:187
+msgid "Configuration Summary"
+msgstr ""
+
+#: App/Helpers/Label.php:188
+msgid "Target PIN:"
+msgstr ""
+
+#: App/Helpers/Label.php:189
+msgid "Not entered"
+msgstr ""
+
+#: App/Helpers/Label.php:190
+msgid "Destination:"
+msgstr ""
+
+#: App/Helpers/Label.php:191
+msgid "Record ID:"
+msgstr ""
+
+#: App/Helpers/Label.php:192
+msgid "New Entry"
+msgstr ""
+
+#: App/Helpers/Label.php:193
+msgid "Best Practice Tips"
+msgstr ""
+
+#: App/Helpers/Label.php:194
+msgid "Transit Days: The actual time couriers take to transport the package from your facility to the customer's doorstep."
+msgstr ""
+
+#: App/Helpers/Label.php:195
+msgid "Processing Days: Extra working days required by your team before handing orders to the courier."
+msgstr ""
+
+#: App/Helpers/Label.php:196
+msgid "Zero Values: Leaving duration at 0 automatically defaults to your global store delivery settings."
+msgstr ""
+
+#: App/Helpers/Label.php:197
+msgid "Using store default shipping duration"
+msgstr ""
+
+#. translators: 1: Minimum delivery days, 2: Maximum delivery days
+#: App/Helpers/Label.php:199
+#: App/Models/DeliveryCalculator.php:116
+#, php-format
+msgid "Delivery in %1$d–%2$d days"
+msgstr ""
+
+#. translators: %1$d: delivery duration in days
+#: App/Helpers/Label.php:201
+#, php-format
+msgid "Delivery within %1$d days"
+msgstr ""
+
+#: App/Helpers/Label.php:202
+msgid "Standard warehouse dispatch"
+msgstr ""
+
+#. translators: %1$d: processing days
+#: App/Helpers/Label.php:204
+#, php-format
+msgid "Ships in %1$d working day(s)"
+msgstr ""
+
+#: App/Helpers/Label.php:205
+msgid "Same-day / next-day dispatch"
+msgstr ""
+
+#: App/Helpers/Label.php:206
+msgid "Delivery is currently suspended for this postal area."
+msgstr ""
+
+#. translators: 1: transit days, 2: processing time text, 3: cash on delivery status
+#: App/Helpers/Label.php:208
+#, php-format
+msgid "Estimated delivery by Nov 7, 2026 (%1$s). %2$s. COD: %3$s."
+msgstr ""
+
+#: App/Helpers/Label.php:210
+msgid "Unavailable (Prepaid only)"
+msgstr ""
+
+#: App/Helpers/Label.php:211
+msgid "COD Eligible"
+msgstr ""
+
+#: App/Helpers/Label.php:217
+msgid "Configure global shipping transit durations, storefront checker placement, response templates, and Cash on Delivery rules."
+msgstr ""
+
+#: App/Helpers/Label.php:218
+msgid "Save Settings"
+msgstr ""
+
+#: App/Helpers/Label.php:219
+msgid "Loading settings..."
+msgstr ""
+
+#: App/Helpers/Label.php:220
+msgid "Standard Delivery Duration & Warehouse Lead Time"
+msgstr ""
+
+#: App/Helpers/Label.php:221
+msgid "Configure default transit duration and fulfillment packing days applied when a PIN code does not specify a custom override."
+msgstr ""
+
+#: App/Helpers/Label.php:222
+msgid "Automatic Delivery Estimate Display:"
+msgstr ""
+
+#. translators: 1: minimum days, 2: maximum days
+#: App/Helpers/Label.php:224
+#, php-format
+msgid "Active delivery duration is currently calculated as a date range (%1$d–%2$d days) because maximum days is greater than minimum days."
+msgstr ""
+
+#. translators: %1$d: minimum days
+#: App/Helpers/Label.php:226
+#, php-format
+msgid "Active delivery duration is currently calculated as a single-day promise (%1$d days) because maximum days is unconfigured or equal to minimum."
+msgstr ""
+
+#: App/Helpers/Label.php:227
+msgid "Delivery Estimate Mode: Delivery Date Range (Auto-Detected)"
+msgstr ""
+
+#: App/Helpers/Label.php:228
+msgid "Delivery Estimate Mode: Exact Single-Day Promise (Auto-Detected)"
+msgstr ""
+
+#. translators: 1: maximum days, 2: minimum days, 3: maximum days
+#: App/Helpers/Label.php:230
+#, php-format
+msgid "Maximum days is set (%1$d d). Pinvora automatically promises a delivery window (e.g. \"%2$d–%3$d days\")."
+msgstr ""
+
+#. translators: %1$d: minimum days
+#: App/Helpers/Label.php:232
+#, php-format
+msgid "Maximum days is not configured or 0. Pinvora automatically promises a single delivery duration (e.g. \"within %1$d days\")."
+msgstr ""
+
+#: App/Helpers/Label.php:233
+msgid "Range Mode"
+msgstr ""
+
+#: App/Helpers/Label.php:234
+msgid "Exact Mode"
+msgstr ""
+
+#: App/Helpers/Label.php:235
+msgid "Standard Minimum Delivery Days"
+msgstr ""
+
+#: App/Helpers/Label.php:236
+msgid "Earliest expected courier shipping arrival time in days (e.g. 3)."
+msgstr ""
+
+#: App/Helpers/Label.php:237
+msgid "Standard Maximum Delivery Days (Optional)"
+msgstr ""
+
+#: App/Helpers/Label.php:239
+msgid "Latest expected courier arrival days (e.g. 5). Leave 0 if you promise a single delivery day."
+msgstr ""
+
+#: App/Helpers/Label.php:240
+msgid "Warehouse Order Processing Time (Days)"
+msgstr ""
+
+#: App/Helpers/Label.php:241
+msgid "Working days required by warehouse team to pack parcels before courier handover. Calculated separately from shipping duration."
+msgstr ""
+
+#: App/Helpers/Label.php:242
+msgid "Daily Order Cut-off Time (24h)"
+msgstr ""
+
+#: App/Helpers/Label.php:243
+msgid "Orders placed after this time automatically receive +1 extra processing day before dispatch calculation."
+msgstr ""
+
+#: App/Helpers/Label.php:244
+msgid "Transit Calculation Mode"
+msgstr ""
+
+#: App/Helpers/Label.php:245
+msgid "Select how courier transit days are calculated. Calendar Days is the standard across courier networks."
+msgstr ""
+
+#: App/Helpers/Label.php:246
+msgid "Calendar Days (Continuous courier transit across weekends; non-deliverable days roll forward)"
+msgstr ""
+
+#: App/Helpers/Label.php:247
+msgid "Working Days Only (Couriers transport shipments strictly on business days)"
+msgstr ""
+
+#: App/Helpers/Label.php:248
+msgid "Courier Non-Working / Holiday Days"
+msgstr ""
+
+#: App/Helpers/Label.php:249
+msgid "Selected days are skipped when projecting estimated customer delivery dates."
+msgstr ""
+
+#: App/Helpers/Label.php:250
+msgid "Storefront Widget Placement & Labels"
+msgstr ""
+
+#: App/Helpers/Label.php:251
+msgid "Choose where the delivery checker appears on WooCommerce product pages and customize text strings."
+msgstr ""
+
+#: App/Helpers/Label.php:252
+msgid "Enable Delivery Checker"
+msgstr ""
+
+#: App/Helpers/Label.php:253
+msgid "Enable or disable the delivery checker across your WooCommerce storefront."
+msgstr ""
+
+#: App/Helpers/Label.php:254
+msgid "Currently active"
+msgstr ""
+
+#: App/Helpers/Label.php:255
+msgid "Currently disabled"
+msgstr ""
+
+#: App/Helpers/Label.php:256
+msgid "Widget Display Location"
+msgstr ""
+
+#: App/Helpers/Label.php:257
+msgid "Choose automatic placement on single product pages, or select \"Shortcode Only\" to manually embed anywhere with the shortcode."
+msgstr ""
+
+#: App/Helpers/Label.php:258
+msgid "Before Add to Cart Button"
+msgstr ""
+
+#: App/Helpers/Label.php:259
+msgid "After Add to Cart Button (Default)"
+msgstr ""
+
+#: App/Helpers/Label.php:260
+msgid "Before Add to Cart Form"
+msgstr ""
+
+#: App/Helpers/Label.php:261
+msgid "After Add to Cart Form"
+msgstr ""
+
+#: App/Helpers/Label.php:262
+msgid "Shortcode Only (Manual Placement via Shortcode)"
+msgstr ""
+
+#: App/Helpers/Label.php:263
+msgid "Manual Shortcode Placement"
+msgstr ""
+
+#: App/Helpers/Label.php:264
+msgid "Active Mode"
+msgstr ""
+
+#: App/Helpers/Label.php:265
+msgid "Automatic product-page injection is disabled. Paste this shortcode anywhere in your product description, Elementor, Divi, Gutenberg block, or custom theme template:"
+msgstr ""
+
+#: App/Helpers/Label.php:266
+msgid "Copy Shortcode"
+msgstr ""
+
+#: App/Helpers/Label.php:267
+msgid "Automatic Injection:"
+msgstr ""
+
+#: App/Helpers/Label.php:268
+msgid "The delivery checker widget will be automatically rendered on single product pages at the selected position."
+msgstr ""
+
+#: App/Helpers/Label.php:269
+msgid "Pinvora Pro:"
+msgstr ""
+
+#: App/Helpers/Label.php:270
+msgid "Live visual widget editor with real-time storefront preview, Gutenberg block, button colors, and theme border customization."
+msgstr ""
+
+#: App/Helpers/Label.php:271
+msgid "Widget Title"
+msgstr ""
+
+#: App/Helpers/Label.php:272
+msgid "Check Button Text"
+msgstr ""
+
+#: App/Helpers/Label.php:273
+msgid "Input Placeholder"
+msgstr ""
+
+#: App/Helpers/Label.php:274
+msgid "Customer Notification Messages"
+msgstr ""
+
+#: App/Helpers/Label.php:275
+msgid "Customize customer delivery status messages. Click any token pill below to insert dynamic values."
+msgstr ""
+
+#: App/Helpers/Label.php:276
+msgid "Enable Success Message Display"
+msgstr ""
+
+#: App/Helpers/Label.php:277
+msgid "Show estimated delivery timeline and payment availability when PIN code is serviceable."
+msgstr ""
+
+#: App/Helpers/Label.php:278
+msgid "Available Dynamic Data Tokens (Click to Copy):"
+msgstr ""
+
+#: App/Helpers/Label.php:279
+msgid "Dynamic Message Placeholders"
+msgstr ""
+
+#: App/Helpers/Label.php:280
+msgid "Dynamic Message Placeholders & Shortcode"
+msgstr ""
+
+#: App/Helpers/Label.php:281
+msgid "Click any placeholder to copy it to clipboard. Pinvora replaces these tokens with real-time calculated values in the customer storefront notification."
+msgstr ""
+
+#: App/Helpers/Label.php:282
+msgid "Click to copy"
+msgstr ""
+
+#: App/Helpers/Label.php:283
+#: App/Helpers/Label.php:298
+msgid "Transit Duration (e.g. 3–5 days)"
+msgstr ""
+
+#: App/Helpers/Label.php:284
+#: App/Helpers/Label.php:299
+msgid "Estimated Arrival Date"
+msgstr ""
+
+#: App/Helpers/Label.php:285
+#: App/Helpers/Label.php:300
+msgid "Processing Lead Time"
+msgstr ""
+
+#: App/Helpers/Label.php:286
+#: App/Helpers/Label.php:301
+msgid "COD Availability Badge"
+msgstr ""
+
+#: App/Helpers/Label.php:287
+#: App/Helpers/Label.php:302
+msgid "Earliest Date"
+msgstr ""
+
+#: App/Helpers/Label.php:288
+#: App/Helpers/Label.php:303
+msgid "Latest Date"
+msgstr ""
+
+#: App/Helpers/Label.php:289
+msgid "Estimated arrival date or formatted delivery window (e.g. Nov 7 – Nov 10)"
+msgstr ""
+
+#: App/Helpers/Label.php:290
+msgid "Earliest estimated arrival date for range mode (e.g. Nov 7)"
+msgstr ""
+
+#: App/Helpers/Label.php:291
+msgid "Latest estimated arrival date for range mode (e.g. Nov 10)"
+msgstr ""
+
+#: App/Helpers/Label.php:292
+msgid "Calculated transit duration in days (e.g. 3–5 days or 3 days)"
+msgstr ""
+
+#: App/Helpers/Label.php:293
+msgid "Fulfillment handling timeline lead text (e.g. Ships within 24 hours)"
+msgstr ""
+
+#: App/Helpers/Label.php:294
+msgid "Cash on Delivery eligibility status message (e.g. COD Available)"
+msgstr ""
+
+#: App/Helpers/Label.php:295
+msgid "Storefront Shortcode"
+msgstr ""
+
+#: App/Helpers/Label.php:296
+msgid "Embed the delivery checker form on any custom page or product layout"
+msgstr ""
+
+#: App/Helpers/Label.php:305
+msgid "Serviceable Delivery Success Message"
+msgstr ""
+
+#: App/Helpers/Label.php:306
+msgid "Supports {delivery_date}, {duration}, {processing_text}, {cod_status}, {min_date}, and {max_date}."
+msgstr ""
+
+#: App/Helpers/Label.php:307
+msgid "Non-Serviceable / Unavailable Message"
+msgstr ""
+
+#: App/Helpers/Label.php:308
+msgid "Shown to the customer when their PIN code is suspended or not in the serviceable database."
+msgstr ""
+
+#: App/Helpers/Label.php:309
+msgid "Shown when the entered PIN code is not serviceable or disabled by the store."
+msgstr ""
+
+#: App/Helpers/Label.php:311
+msgid "Configure default Cash on Delivery availability across all serviceable PIN codes."
+msgstr ""
+
+#: App/Helpers/Label.php:312
+msgid "Default Cash on Delivery (COD) Status"
+msgstr ""
+
+#: App/Helpers/Label.php:313
+msgid "Allow Cash on Delivery by default when a serviceable PIN code does not specify a custom payment override."
+msgstr ""
+
+#: App/Helpers/Label.php:314
+msgid "Enable COD by Default"
+msgstr ""
+
+#: App/Helpers/Label.php:315
+msgid "When enabled, all serviceable PIN codes allow Cash on Delivery unless explicitly turned off for an individual PIN code."
+msgstr ""
+
+#: App/Helpers/Label.php:316
+msgid "Plugin Deletion & Data Cleanup"
+msgstr ""
+
+#: App/Helpers/Label.php:317
+msgid "Control whether database tables and stored plugin settings are removed when Pinvora is deleted."
+msgstr ""
+
+#: App/Helpers/Label.php:318
+msgid "Delete Data on Uninstall"
+msgstr ""
+
+#: App/Helpers/Label.php:319
+msgid "Permanently drop the PIN codes database table, delete plugin configuration settings, and clear transients when Pinvora is deleted via WordPress Plugins screen."
+msgstr ""
+
+#: App/Helpers/Label.php:320
+msgid "Warning: If enabled, all saved serviceable PIN codes and configurations will be permanently erased upon plugin deletion. Leave unchecked to preserve your data."
+msgstr ""
+
+#: App/Helpers/Label.php:322
+msgid "Sunday"
+msgstr ""
+
+#: App/Helpers/Label.php:323
+msgid "Monday"
+msgstr ""
+
+#: App/Helpers/Label.php:324
+msgid "Tuesday"
+msgstr ""
+
+#: App/Helpers/Label.php:325
+msgid "Wednesday"
+msgstr ""
+
+#: App/Helpers/Label.php:326
+msgid "Thursday"
+msgstr ""
+
+#: App/Helpers/Label.php:327
+msgid "Friday"
+msgstr ""
+
+#: App/Helpers/Label.php:328
+msgid "Saturday"
+msgstr ""
+
+#: App/Helpers/Label.php:333
+msgid "PIN code is required"
+msgstr ""
+
+#: App/Helpers/Label.php:334
+msgid "PIN code must contain 3 to 10 digits (e.g. 638001)"
+msgstr ""
+
+#: App/Helpers/Label.php:335
+msgid "City name must be under 100 characters"
+msgstr ""
+
+#: App/Helpers/Label.php:336
+msgid "State name must be under 100 characters"
+msgstr ""
+
+#: App/Helpers/Label.php:337
+msgid "Must be a whole number"
+msgstr ""
+
+#: App/Helpers/Label.php:338
+msgid "Duration cannot be negative"
+msgstr ""
+
+#: App/Helpers/Label.php:339
+msgid "Duration cannot exceed 60 days"
+msgstr ""
+
+#: App/Helpers/Label.php:340
+msgid "Processing days cannot be negative"
+msgstr ""
+
+#: App/Helpers/Label.php:341
+msgid "Processing days cannot exceed 30 days"
+msgstr ""
+
+#: App/Helpers/Label.php:342
+msgid "Maximum delivery days must be greater than or equal to minimum days"
+msgstr ""
+
+#: App/Helpers/Label.php:343
+msgid "Minimum delivery days must be at least 1"
+msgstr ""
+
+#: App/Helpers/Label.php:344
+msgid "Cut-off time must be in 24h format (e.g. 14:00)"
+msgstr ""
+
+#: App/Helpers/Label.php:345
+msgid "Widget title cannot be empty"
+msgstr ""
+
+#: App/Helpers/Label.php:346
+msgid "Widget title cannot exceed 120 characters"
+msgstr ""
+
+#: App/Helpers/Label.php:347
+msgid "Button text cannot be empty"
+msgstr ""
+
+#: App/Helpers/Label.php:348
+msgid "Button text cannot exceed 60 characters"
+msgstr ""
+
+#: App/Helpers/Label.php:349
+msgid "Input placeholder cannot be empty"
+msgstr ""
+
+#: App/Helpers/Label.php:350
+msgid "Placeholder cannot exceed 60 characters"
+msgstr ""
+
+#: App/Helpers/Label.php:351
+msgid "Widget position must be selected"
+msgstr ""
+
+#: App/Helpers/Label.php:352
+msgid "Success message template cannot be empty"
+msgstr ""
+
+#: App/Helpers/Label.php:353
+msgid "Unavailable message cannot be empty"
+msgstr ""
+
+#: App/Helpers/Label.php:354
+#: App/Models/SettingsModel.php:145
+msgid "At least one working day must remain enabled. You cannot exclude all seven days of the week."
+msgstr ""
+
+#: App/Helpers/Label.php:355
+msgid "Please fix the form errors before saving."
+msgstr ""
+
+#: App/Helpers/Label.php:359
+msgid "Saved Successfully"
+msgstr ""
+
+#: App/Helpers/Label.php:360
+#: App/Models/PinCodeModel.php:119
+msgid "PIN code created successfully."
+msgstr ""
+
+#: App/Helpers/Label.php:361
+msgid "PIN code added successfully."
+msgstr ""
+
+#: App/Helpers/Label.php:362
+#: App/Models/PinCodeModel.php:277
+msgid "PIN code updated successfully."
+msgstr ""
+
+#: App/Helpers/Label.php:363
+msgid "PIN code record permanently deleted."
+msgstr ""
+
+#: App/Helpers/Label.php:364
+msgid "Store delivery settings saved successfully."
+msgstr ""
+
+#: App/Helpers/Label.php:365
+msgid "Settings Saved"
+msgstr ""
+
+#: App/Helpers/Label.php:366
+msgid "Save Failed"
+msgstr ""
+
+#: App/Helpers/Label.php:367
+msgid "Action Failed"
+msgstr ""
+
+#: App/Helpers/Label.php:368
+msgid "Delete Failed"
+msgstr ""
+
+#: App/Helpers/Label.php:369
+msgid "Deleted"
+msgstr ""
+
+#: App/Helpers/Label.php:370
+msgid "Data Error"
+msgstr ""
+
+#: App/Helpers/Label.php:371
+msgid "Validation Error"
+msgstr ""
+
+#: App/Helpers/Label.php:372
+msgid "Validation Failed"
+msgstr ""
+
+#: App/Helpers/Label.php:373
+msgid "Token Copied"
+msgstr ""
+
+#. translators: %s: dynamic token name
+#: App/Helpers/Label.php:375
+#, php-format
+msgid "Token %s copied to clipboard."
+msgstr ""
+
+#: App/Helpers/Label.php:376
+msgid "Record Not Found"
+msgstr ""
+
+#: App/Helpers/Label.php:377
+msgid "Serviceability Activated"
+msgstr ""
+
+#: App/Helpers/Label.php:378
+msgid "Serviceability Suspended"
+msgstr ""
+
+#. translators: %s: PIN code number
+#: App/Helpers/Label.php:380
+#, php-format
+msgid "PIN code %s marked as Active."
+msgstr ""
+
+#. translators: %s: PIN code number
+#: App/Helpers/Label.php:382
+#, php-format
+msgid "PIN code %s marked as Inactive."
+msgstr ""
+
+#: App/Helpers/Label.php:383
+msgid "COD Enabled"
+msgstr ""
+
+#. translators: %s: PIN code number
+#: App/Helpers/Label.php:386
+#, php-format
+msgid "Cash on Delivery enabled for PIN %s."
+msgstr ""
+
+#. translators: %s: PIN code number
+#: App/Helpers/Label.php:388
+#, php-format
+msgid "Cash on Delivery disabled for PIN %s."
+msgstr ""
+
+#. translators: 1: Plugin name, 2: Required PHP version
+#: App/Helpers/Plugins.php:103
+#, php-format
+msgid "%1$s requires at least PHP version %2$s."
+msgstr ""
+
+#. translators: 1: Plugin name, 2: Required WordPress version
+#: App/Helpers/Plugins.php:112
+#, php-format
+msgid "%1$s requires at least WordPress version %2$s."
+msgstr ""
+
+#. translators: %s: Plugin name
+#: App/Helpers/Plugins.php:121
+#, php-format
+msgid "%s requires WooCommerce to be installed and active."
+msgstr ""
+
+#. translators: 1: Plugin name, 2: Required WooCommerce version
+#: App/Helpers/Plugins.php:129
+#, php-format
+msgid "%1$s requires at least WooCommerce version %2$s."
+msgstr ""
+
+#: App/Models/DeliveryCalculator.php:78
+msgid "Delivery is not available for this location."
+msgstr ""
+
+#. translators: %d: Number of delivery days
+#: App/Models/DeliveryCalculator.php:123
+#, php-format
+msgid "Delivery within %d days"
+msgstr ""
+
+#. translators: %d: Number of working days
+#: App/Models/DeliveryCalculator.php:214
+#, php-format
+msgid "Ships in %d working day"
+msgid_plural "Ships in %d working days"
+msgstr[0] ""
+msgstr[1] ""
+
+#: App/Models/DeliveryCalculator.php:218
+msgid "Same-day dispatch"
+msgstr ""
+
+#: App/Models/DeliveryCalculator.php:224
+msgid "Estimated delivery by {max_date} ({duration}). COD: {cod_status}."
+msgstr ""
+
+#: App/Models/DeliveryCalculator.php:229
+msgid "Not Available"
+msgstr ""
+
+#: App/Models/DeliveryCalculator.php:434
+msgid "Delivery is currently unavailable based on the store delivery schedule."
+msgstr ""
+
+#: App/Models/PinCodeModel.php:34
+#: App/Models/PinCodeModel.php:53
+#: App/Models/PinCodeModel.php:151
+#: App/Models/PinCodeModel.php:169
+msgid "Invalid PIN code format. Must contain 3 to 10 alphanumeric characters."
+msgstr ""
+
+#: App/Models/PinCodeModel.php:42
+#: App/Models/PinCodeModel.php:161
+msgid "PIN code cannot be empty."
+msgstr ""
+
+#. translators: %s: PIN code
+#: App/Models/PinCodeModel.php:67
+#: App/Models/PinCodeModel.php:183
+#, php-format
+msgid "PIN code \"%s\" already exists in the database."
+msgstr ""
+
+#: App/Models/PinCodeModel.php:108
+msgid "Database error: Could not insert PIN code."
+msgstr ""
+
+#: App/Models/PinCodeModel.php:139
+#: App/Models/PinCodeModel.php:296
+msgid "Record not found."
+msgstr ""
+
+#: App/Models/PinCodeModel.php:244
+msgid "No changes to update."
+msgstr ""
+
+#: App/Models/PinCodeModel.php:264
+msgid "Database error: Could not update record."
+msgstr ""
+
+#: App/Models/PinCodeModel.php:310
+msgid "Database error: Could not delete record."
+msgstr ""
+
+#: App/Models/PinCodeModel.php:318
+msgid "PIN code deleted successfully."
+msgstr ""
+
+#: App/Setup.php:130
+msgid "Settings"
+msgstr ""
+
+#. translators: 1: Required PHP version, 2: Current PHP version
+#: pinvora-delivery-checker-for-woocommerce.php:46
+#, php-format
+msgid "Requires at least PHP version %1$s (you are running version %2$s). Please upgrade your PHP version."
+msgstr ""
+
+#: pinvora-delivery-checker-for-woocommerce.php:66
+msgid "Autoloader is missing. If you installed this plugin from source, please run composer install."
+msgstr ""

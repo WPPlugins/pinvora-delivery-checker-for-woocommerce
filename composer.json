@@ -1,0 +1,17 @@
+{
+  "name": "pinvora/pinvora-delivery-checker-for-woocommerce",
+  "description": "Pinvora – Delivery Checker for WooCommerce",
+  "type": "wordpress-plugin",
+  "license": "GPL-2.0-or-later",
+  "config": {
+    "platform-check": false
+  },
+  "autoload": {
+    "psr-4": {
+      "Pinvora\\": ""
+    }
+  },
+  "require": {
+    "php": ">=7.4"
+  }
+}

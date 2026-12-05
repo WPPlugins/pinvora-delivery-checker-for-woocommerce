@@ -1,0 +1,35 @@
+/**
+ * Pinvora Full Screen Admin Dashboard Styling
+ */
+
+.toplevel_page_pinvora-delivery-checker-for-woocommerce #wpcontent {
+	padding-left: 0 !important;
+	padding-right: 0 !important;
+}
+
+.toplevel_page_pinvora-delivery-checker-for-woocommerce #wpbody-content {
+	padding-bottom: 0 !important;
+	float: none !important;
+}
+
+.toplevel_page_pinvora-delivery-checker-for-woocommerce #wpfooter {
+	display: none !important;
+}
+
+.toplevel_page_pinvora-delivery-checker-for-woocommerce .pinvora-admin-scope,
+.pinvora-root .pinvora-admin-scope {
+	margin: 0 !important;
+	padding: 0 !important;
+	width: 100% !important;
+	min-height: calc(100vh - 32px);
+	background-color: #fafafa;
+	box-sizing: border-box;
+}
+
+.toplevel_page_pinvora-delivery-checker-for-woocommerce #pinvora-admin-app,
+.pinvora-root#pinvora-admin-app,
+#pinvora-admin-app.pinvora-root {
+	width: 100%;
+	min-height: calc(100vh - 32px);
+	box-sizing: border-box;
+}
